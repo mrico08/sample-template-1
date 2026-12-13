@@ -83,3 +83,4 @@ Open http://localhost:5173.
 - Backend uses SQLite out of the box. To demo a DB container, set `DB_CONNECTION=mysql` (or `pgsql`) plus `DB_HOST`, `DB_DATABASE`, `DB_USERNAME`, `DB_PASSWORD` in `backend/.env`; `/api/health` shows whether the DB is reachable.
 - CORS allows all origins (`backend/config/cors.php`).
 - `/api/health` returns the container hostname, handy for showing which container served the request.
+"test" 
