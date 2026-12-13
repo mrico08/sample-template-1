@@ -1,0 +1,16 @@
+.container { max-width: 720px; margin: 0 auto; padding: 2rem 1rem; text-align: left; }
+.muted { color: #888; }
+.card { border: 1px solid #8884; border-radius: 10px; padding: 1rem 1.25rem; margin-top: 1.5rem; }
+.card-header { display: flex; justify-content: space-between; align-items: center; }
+.status.error { color: #e5484d; }
+.health { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 1rem; margin: 0; }
+.health dt { font-size: 0.75rem; text-transform: uppercase; color: #888; }
+.health dd { margin: 0; font-family: monospace; word-break: break-all; }
+.task-form { display: flex; gap: 0.5rem; margin-bottom: 1rem; }
+.task-form input { flex: 1; padding: 0.5rem; border-radius: 6px; border: 1px solid #8886; }
+.tasks { list-style: none; padding: 0; margin: 0; }
+.tasks li { display: flex; justify-content: space-between; align-items: center; padding: 0.5rem 0; border-bottom: 1px solid #8882; }
+.tasks li.done label { text-decoration: line-through; color: #888; }
+.tasks label { display: flex; gap: 0.5rem; align-items: center; }
+button { padding: 0.4rem 0.9rem; border-radius: 6px; border: 1px solid #8886; cursor: pointer; background: transparent; color: inherit; }
+button.danger { color: #e5484d; }
