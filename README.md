@@ -84,4 +84,3 @@ Open http://localhost:5173.
 - CORS allows all origins (`backend/config/cors.php`).
 - `/api/health` returns the container hostname, handy for showing which container served the request.
 "test" 
-DB_PASSWORD=secret123
