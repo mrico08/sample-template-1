@@ -9,14 +9,14 @@ frontend/  React 19 + Vite SPA
 
 ## API endpoints (`backend/routes/api.php`)
 
-| Method | Path              | Description                                   |
-| ------ | ----------------- | --------------------------------------------- |
+| Method | Path              | Description                                      |
+| ------ | ----------------- | ------------------------------------------------ |
 | GET    | `/api/health`     | App, PHP, Laravel, DB status, container hostname |
-| GET    | `/api/tasks`      | List tasks                                    |
-| POST   | `/api/tasks`      | Create `{ "title": "..." }`                   |
-| GET    | `/api/tasks/{id}` | Show task                                     |
-| PATCH  | `/api/tasks/{id}` | Update `{ "title"?, "completed"? }`           |
-| DELETE | `/api/tasks/{id}` | Delete task                                   |
+| GET    | `/api/tasks`      | List tasks                                       |
+| POST   | `/api/tasks`      | Create `{ "title": "..." }`                      |
+| GET    | `/api/tasks/{id}` | Show task                                        |
+| PATCH  | `/api/tasks/{id}` | Update `{ "title"?, "completed"? }`              |
+| DELETE | `/api/tasks/{id}` | Delete task                                      |
 
 ## Run with Docker
 
@@ -24,11 +24,11 @@ frontend/  React 19 + Vite SPA
 docker compose up --build
 ```
 
-| Service    | URL / port                        | Image                                  |
-| ---------- | --------------------------------- | -------------------------------------- |
-| frontend   | http://localhost:5174             | `frontend/Dockerfile` (nginx, prod build) |
-| backend    | http://localhost:8000/api/health  | `backend/Dockerfile` (php:8.2-apache)  |
-| db         | `localhost:3308` (laravel/secret) | `mysql:8.4`                            |
+| Service  | URL / port                        | Image                                     |
+| -------- | --------------------------------- | ----------------------------------------- |
+| frontend | http://localhost:5174             | `frontend/Dockerfile` (nginx, prod build) |
+| backend  | http://localhost:8000/api/health  | `backend/Dockerfile` (php:8.2-apache)     |
+| db       | `localhost:3308` (laravel/secret) | `mysql:8.4`                               |
 
 On start the backend waits for MySQL, then runs migrations and seeds 5 demo tasks (only if the table is empty).
 
@@ -84,3 +84,5 @@ Open http://localhost:5173.
 - CORS allows all origins (`backend/config/cors.php`).
 - `/api/health` returns the container hostname, handy for showing which container served the request.
 "test" 
+
+sample test 1 sample test 1
